@@ -1,0 +1,5 @@
+node_modules/
+app/release*/
+app/dist/*.png
+app/dist/*.ico
+docs/*.png
