@@ -1,0 +1,2 @@
+const fs=require('fs'),path=require('path');
+fs.mkdirSync('app/dist',{recursive:true});fs.mkdirSync('docs',{recursive:true});for(const name of ['logo.png','logo-no-english.png','app-icon.png','app-icon.ico']){const data=fs.readFileSync(path.join('assets',name+'.base64'),'utf8');fs.writeFileSync(path.join('app/dist',name),Buffer.from(data.trim(),'base64'));if(['logo.png','app-icon.png'].includes(name))fs.writeFileSync(path.join('docs',name),Buffer.from(data.trim(),'base64'));}
